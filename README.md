@@ -1,4 +1,4 @@
-# Hi, I'm Abhay Patel (@BrutalDesu) ⚡
+# Hi, I'm (@BrutalDesu) ⚡
 
 **AI Systems & Automation Architect · Python & Full-Stack Developer · Cloud & Hardware Specialist**
 
